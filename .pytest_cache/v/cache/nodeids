@@ -1,0 +1,5 @@
+[
+  "tests/test_safety.py::test_env_is_ignored",
+  "tests/test_safety.py::test_no_personal_account_client",
+  "tests/test_safety.py::test_no_telethon_or_session_code"
+]

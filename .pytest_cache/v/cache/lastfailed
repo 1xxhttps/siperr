@@ -1,0 +1,4 @@
+{
+  "tests/test_safety.py::test_no_telethon_or_session_code": true,
+  "tests/test_safety.py::test_no_personal_account_client": true
+}
